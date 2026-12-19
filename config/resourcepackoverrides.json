@@ -36,6 +36,12 @@
     "file/Cobbleverse Espanol Latino.zip"
   ],
   "pack_overrides": {
+    "file/CqsAnimation.zip": {
+      "required": true,
+      "default_position": "top",
+      "title": "\"§e§lAnimaciones Mega §f(CQS)\"",
+      "description": "\"§a✔ Ataques especiales de megaevoluciones\""
+    },
     "file/Cobbleverse Espanol Latino": {
       "title": "\"§e§lLOS INCAPAZES §fEspañol Latino\"",
       "description": "\"§a✔ Traducción al español latino\""

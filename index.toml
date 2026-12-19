@@ -38,7 +38,7 @@ hash = "326dc427fccebad97ad4ab6fe42a1ec5734556b2200b306ef520c76672a5e58b"
 
 [[files]]
 file = "config/fancymenu/customization/cobbleverse_main_curseforge.txt"
-hash = "14f6812725ac078fb88812b5515f7a0103237a350019becfbd480c0e0e3b484a"
+hash = "6ef04e1e142fe99a443902aa8708464a0e7ab7812fba3aa6ab62ab81b5add540"
 
 [[files]]
 file = "config/fancymenu/customization/cobbleverse_multiplayer_screen.txt"
@@ -58,7 +58,7 @@ hash = "6350fcb92b4d5ac8a723fe97335856eeeb45fbfc97e4ff4ddebedb4ee7bfb0bf"
 
 [[files]]
 file = "config/resourcepackoverrides.json"
-hash = "11eb4d17807aaa7fd3635f37ae7bd4a9f4eace9c0839e89c93bfd7420accc238"
+hash = "592d41577d8b265c1b191d515ce29c864758025f9ae912550164e5004992a1c2"
 
 [[files]]
 file = "mods/accessories.pw.toml"
@@ -742,6 +742,11 @@ metafile = true
 [[files]]
 file = "mods/zoomify.pw.toml"
 hash = "b0bed5bcb293cb28c908d3568b15333f116f6ccdd9ad3dcd26b79b548c0bf435"
+metafile = true
+
+[[files]]
+file = "resourcepacks/cobblemoncqsanimation.pw.toml"
+hash = "d001c0583cb5c5efd92a87a8ca3c3a62960583ed4cf6d99e09b20ce764f1e0cc"
 metafile = true
 
 [[files]]

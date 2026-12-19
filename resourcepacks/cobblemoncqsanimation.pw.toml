@@ -1,0 +1,13 @@
+name = "CobblemonCQSanimation"
+filename = "CqsAnimation.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/LR8ktM2X/versions/Kswk0CIK/CqsAnimation.zip"
+hash-format = "sha512"
+hash = "b92fb1fe3d632f8498667f53be0d30a566b3b3e69ffc134a9960533b3613a04a57be0132299a6c73ad731f607c740f7add54aa31f8a35c9e15e48ef92173df05"
+
+[update]
+[update.modrinth]
+mod-id = "LR8ktM2X"
+version = "Kswk0CIK"
