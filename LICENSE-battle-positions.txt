@@ -1,0 +1,3 @@
+cobblemon-battle-positions-1.1.3.jar
+Autor: Ramen - https://github.com/ramen/cobblemon-battle-positions
+Licencia: MIT (se incluye aquí porque no está publicado en Modrinth ni CurseForge).
