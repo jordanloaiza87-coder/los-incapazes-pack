@@ -421,7 +421,7 @@ element {
 
 element {
   interactable = true
-  source = %#FFD700%**LOS INCAPAZES**%#% %#7FDBFF%Launcher v1.0.4%#% %#D3D3D3%[%#%%#00E64D%1.21.1%#%%#D3D3D3%]%#%
+  source = %#FFD700%**LOS INCAPAZES**%#% %#7FDBFF%Launcher v1.0.5%#% %#D3D3D3%[%#%%#00E64D%1.21.1%#%%#D3D3D3%]%#%
   source_mode = direct
   shadow = true
   enable_scrolling = false
@@ -460,7 +460,7 @@ element {
   anchor_point = bottom-left
   x = 5
   y = -6
-  width = 174
+  width = 320
   height = 17
   stay_on_screen = true
   element_loading_requirement_container_identifier = 761c9532-c0df-4b9f-9537-ad9b151cc1ab-1734822265864
