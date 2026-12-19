@@ -17,6 +17,10 @@ file = "config/fancymenu/assets/incapaz_sinnombre96.png"
 hash = "122507349fc8de476fa97ba514fffe937a67ff13d84fea060f794ad93d3f123d"
 
 [[files]]
+file = "config/fancymenu/assets/incapaz_zorexeclipse.png"
+hash = "e82e254d316ba20e72dd0be46f640d221eae2d2f3ee39efdb655288b78035977"
+
+[[files]]
 file = "config/fancymenu/assets/incapazes_icon_16.png"
 hash = "194214ee4b82959521b456bf6f3310b518d95f6afa767728d461b48c43992eb7"
 
@@ -34,7 +38,7 @@ hash = "326dc427fccebad97ad4ab6fe42a1ec5734556b2200b306ef520c76672a5e58b"
 
 [[files]]
 file = "config/fancymenu/customization/cobbleverse_main_curseforge.txt"
-hash = "10d4d9e30a5c241910aae359b93acd6a144970f254fcd57354d61e0e70ab7e39"
+hash = "591044c3523b649adafedd80ff801960b96901708c925a1a7d1ccf4350166153"
 
 [[files]]
 file = "config/fancymenu/customization/cobbleverse_multiplayer_screen.txt"
