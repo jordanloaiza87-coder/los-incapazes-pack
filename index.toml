@@ -50,7 +50,7 @@ hash = "6350fcb92b4d5ac8a723fe97335856eeeb45fbfc97e4ff4ddebedb4ee7bfb0bf"
 
 [[files]]
 file = "config/resourcepackoverrides.json"
-hash = "a041ceed6c03204ab0f6068b8b07598cf52e5eca70ac1db6be0544c57fbf935d"
+hash = "11eb4d17807aaa7fd3635f37ae7bd4a9f4eace9c0839e89c93bfd7420accc238"
 
 [[files]]
 file = "mods/accessories.pw.toml"
