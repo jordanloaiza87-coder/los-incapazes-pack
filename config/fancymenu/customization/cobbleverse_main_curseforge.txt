@@ -1113,11 +1113,11 @@ element {
   auto_sizing_base_gui_width = 0
   auto_sizing_base_gui_height = 0
   sticky_anchor = false
-  anchor_point = mid-right
-  x = -185
-  y = -10
-  width = 150
-  height = 138
+  anchor_point = bottom-left
+  x = 52
+  y = -116
+  width = 100
+  height = 92
   stay_on_screen = true
   element_loading_requirement_container_identifier = a55d2938-159c-40b1-a9c3-1dbf146b6dab-1797695697256
   [loading_requirement_container_meta:a55d2938-159c-40b1-a9c3-1dbf146b6dab-1797695697256] = [groups:][instances:]
