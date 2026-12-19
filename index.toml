@@ -38,7 +38,7 @@ hash = "326dc427fccebad97ad4ab6fe42a1ec5734556b2200b306ef520c76672a5e58b"
 
 [[files]]
 file = "config/fancymenu/customization/cobbleverse_main_curseforge.txt"
-hash = "5c0113c42b700ba118e6f1f8e90670c70f00ca79dbc24ea421968ac9bedd01e9"
+hash = "60b56cce088e18637aec3d614b747a1d147cea54b99984a1a8a2a2e0d9d89291"
 
 [[files]]
 file = "config/fancymenu/customization/cobbleverse_multiplayer_screen.txt"
@@ -217,11 +217,6 @@ metafile = true
 [[files]]
 file = "mods/cobblemon-mega-showdown.pw.toml"
 hash = "b2b561dbbbeb422a9ab4b8e714db3f1a56c571c3f45536226fc9393e7ee1a82e"
-metafile = true
-
-[[files]]
-file = "mods/cobblemonneoanimation.pw.toml"
-hash = "1eccaf4d665ac418a844269e394a03a04265698d46e40ac3ec59fc5e76db87ce"
 metafile = true
 
 [[files]]
