@@ -29,8 +29,12 @@ file = "config/fancymenu/assets/los_incapazes_title.png"
 hash = "d9e13f32ca8806bb42ddac0c5a203cc8e99ad7facaaa4e7942297372052f12b7"
 
 [[files]]
+file = "config/fancymenu/assets/pikachu.gif"
+hash = "326dc427fccebad97ad4ab6fe42a1ec5734556b2200b306ef520c76672a5e58b"
+
+[[files]]
 file = "config/fancymenu/customization/cobbleverse_main_curseforge.txt"
-hash = "2ae434463d1b25ca4280701a0decd02c9370cc304f26c5259ff7aacdd0b58217"
+hash = "c3f9dacfb964ab2f12569720ec8db35e69822d9fefc4ba3804b31065dfc4e868"
 
 [[files]]
 file = "config/fancymenu/customization/cobbleverse_multiplayer_screen.txt"
