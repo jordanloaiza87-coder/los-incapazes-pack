@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/customsplashscreen/background.png"
-hash = "2236857560cfdb8e77e29c87d72b87409eb7654a17fe9b4298c7c72351b07460"
+hash = "d16183f57d38777e2f4a8a57702d913e2b159cd67f80f437333af1b33edf555e"
 
 [[files]]
 file = "config/fancymenu/assets/incapaz_itsjordanxd.png"
@@ -38,7 +38,7 @@ hash = "326dc427fccebad97ad4ab6fe42a1ec5734556b2200b306ef520c76672a5e58b"
 
 [[files]]
 file = "config/fancymenu/customization/cobbleverse_main_curseforge.txt"
-hash = "60b56cce088e18637aec3d614b747a1d147cea54b99984a1a8a2a2e0d9d89291"
+hash = "b3a1690192d603cb32973eade5793ac7a5d02bbf3a05bed1db270ce0ecf69ca4"
 
 [[files]]
 file = "config/fancymenu/customization/cobbleverse_multiplayer_screen.txt"
