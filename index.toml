@@ -5,6 +5,10 @@ file = "config/customsplashscreen/background.png"
 hash = "c830004f5f1eb4024b9095363aa3ea48910cd2641c9da230e8078b4e551dcbeb"
 
 [[files]]
+file = "config/fancymenu/assets/corona_johto.png"
+hash = "e9fb5c929ce148f7a159fbc039b63ca555fd8dca7a8caaa329085b579e5db8bc"
+
+[[files]]
 file = "config/fancymenu/assets/incapaz_itsjordanxd.png"
 hash = "e97b24994ac992911759cc66394cbedd308f26317dd9f73acfe1ab62d313a7ba"
 
@@ -29,6 +33,10 @@ file = "config/fancymenu/assets/incapazes_icon_32.png"
 hash = "374537bb2704b35310ee7c569ce64702bfacbbacba35113727dfc003a7d9fcbf"
 
 [[files]]
+file = "config/fancymenu/assets/johto_fondo.png"
+hash = "f0f8b3e23c32e21c0df6e260cab30ab27b8a2adffe0ccc3c0792231be704688b"
+
+[[files]]
 file = "config/fancymenu/assets/los_incapazes_title.png"
 hash = "d9e13f32ca8806bb42ddac0c5a203cc8e99ad7facaaa4e7942297372052f12b7"
 
@@ -38,7 +46,7 @@ hash = "326dc427fccebad97ad4ab6fe42a1ec5734556b2200b306ef520c76672a5e58b"
 
 [[files]]
 file = "config/fancymenu/customization/cobbleverse_main_curseforge.txt"
-hash = "fa415262ef39078b7fb8b55d17a5096f82cc47b80e5bae3d3f611569f3909536"
+hash = "bae2132f7e740444ca68e06250f91eb4c6ca8b69b4fcec15d8a5f16ab2560e6b"
 
 [[files]]
 file = "config/fancymenu/customization/cobbleverse_multiplayer_screen.txt"
@@ -53,8 +61,40 @@ file = "config/fancymenu/customization/cobbleverse_resourcepack_selection.txt"
 hash = "7c20705e14b882df3f3445bc0d5c63a3598190d75035e146ded88d211dc3ac54"
 
 [[files]]
+file = "config/fancymenu/customization/incapazes_menu_johto.txt"
+hash = "a8e99c4a6008c34cad76f2d44d4d05267e7c742d5fac2fed17816d4c0650b4c1"
+
+[[files]]
 file = "config/fancymenu/options.txt"
 hash = "6350fcb92b4d5ac8a723fe97335856eeeb45fbfc97e4ff4ddebedb4ee7bfb0bf"
+
+[[files]]
+file = "config/fancymenu/slideshows/johto/images/AlfredoGym.png"
+hash = "7580f59c29a024ec3005fbb5081c8387f2f469faaadc635635933f16cede2cf9"
+
+[[files]]
+file = "config/fancymenu/slideshows/johto/images/FurioGym.png"
+hash = "001051dc0994739bf92134f79b6639b0f3321167feebbd96df9498c48f9ca1a4"
+
+[[files]]
+file = "config/fancymenu/slideshows/johto/images/JohtoLeague.png"
+hash = "b36f8ca18ba7c26afa4b4aceda0921594cacda4807c7e15247381cd744ffab03"
+
+[[files]]
+file = "config/fancymenu/slideshows/johto/images/NightSuicuneAurora.png"
+hash = "43cc61c7b0612c21e761e434ad7e57029eff054b925b3b3af4404beb7beeef75"
+
+[[files]]
+file = "config/fancymenu/slideshows/johto/images/RadioTower.png"
+hash = "aaa397cbdd4acf6f7339986a5756164be1ca8fc6f53ace953b640116fd8eac56"
+
+[[files]]
+file = "config/fancymenu/slideshows/johto/images/WhirlIsland.png"
+hash = "33dc6754230b09ea4148488d00cf5320b0ea39382bfa143b94064077bc606807"
+
+[[files]]
+file = "config/fancymenu/slideshows/johto/properties.txt"
+hash = "e12af11c222eeecf5f1a7d70436005bc9180d68c844016fdd6877c5d8dab54cc"
 
 [[files]]
 file = "config/resourcepackoverrides.json"
@@ -398,6 +438,10 @@ metafile = true
 file = "mods/immediatelyfast.pw.toml"
 hash = "77f6e9023549d98ee3d99c7417fa1863cfd27d734c8c1f60fbf6455d2dbb5d72"
 metafile = true
+
+[[files]]
+file = "mods/incapazes-1.0.0.jar"
+hash = "a0a724a0f56522454591564095774bfb303e1c4bfebf4125882dad5987f4551c"
 
 [[files]]
 file = "mods/infinite-music.pw.toml"
