@@ -9,7 +9,8 @@ layout-meta {
   randomgroup = 1
   randomonlyfirsttime = false
   layout_index = 0
-  [loading_requirement_container_meta:83d89855-10cb-4f33-bc72-cf41b20188f5-1793366664902] = [groups:][instances:]
+  [loading_requirement_container_meta:83d89855-10cb-4f33-bc72-cf41b20188f5-1793366664902] = [groups:][instances:10470000-0000-4000-c000-000000000001-1798000000000;]
+  [loading_requirement:fancymenu_loading_requirement_file_exists][requirement_mode:if_not][req_id:10470000-0000-4000-c000-000000000001-1798000000000] = config/incapazes/region_1
 }
 
 customization {
@@ -421,7 +422,7 @@ element {
 
 element {
   interactable = true
-  source = %#FFD700%**LOS INCAPAZES**%#% %#7FDBFF%Launcher v1.0.12%#% %#D3D3D3%[%#%%#00E64D%1.21.1%#%%#D3D3D3%]%#%
+  source = %#FFD700%**LOS INCAPAZES**%#% %#7FDBFF%Launcher v1.0.13%#% %#D3D3D3%[%#%%#00E64D%1.21.1%#%%#D3D3D3%]%#%
   source_mode = direct
   shadow = true
   enable_scrolling = false

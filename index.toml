@@ -5,6 +5,22 @@ file = "config/customsplashscreen/background.png"
 hash = "c830004f5f1eb4024b9095363aa3ea48910cd2641c9da230e8078b4e551dcbeb"
 
 [[files]]
+file = "config/fancymenu/assets/boton_johto.png"
+hash = "3085f7c66b3183e83d339edacfb70c68a8a5885ae8b92317b3eb58ad72940bbe"
+
+[[files]]
+file = "config/fancymenu/assets/boton_johto_inactivo.png"
+hash = "7012f0955b97bff80b61de7045ff6510c5093d5c0dc34f72f95559c7f1d29935"
+
+[[files]]
+file = "config/fancymenu/assets/boton_johto_sobre.png"
+hash = "1375cfed91246d7fd5c1afe4fb54c2b1c4caaa81fb4382abee51ae121f40cff2"
+
+[[files]]
+file = "config/fancymenu/assets/cinta_johto.png"
+hash = "6aabb6ceb83c9275fbfbfbb49ae5a68fb76d73f68fcd18c3cb76aee5baf1b10a"
+
+[[files]]
 file = "config/fancymenu/assets/corona_johto.png"
 hash = "e9fb5c929ce148f7a159fbc039b63ca555fd8dca7a8caaa329085b579e5db8bc"
 
@@ -41,12 +57,24 @@ file = "config/fancymenu/assets/los_incapazes_title.png"
 hash = "d9e13f32ca8806bb42ddac0c5a203cc8e99ad7facaaa4e7942297372052f12b7"
 
 [[files]]
+file = "config/fancymenu/assets/los_incapazes_title_johto.png"
+hash = "288753dc6873d9a1f9450373b1073f82fc7971a5286d6609bdd6e47b62defde0"
+
+[[files]]
 file = "config/fancymenu/assets/pikachu.gif"
 hash = "326dc427fccebad97ad4ab6fe42a1ec5734556b2200b306ef520c76672a5e58b"
 
 [[files]]
+file = "config/fancymenu/assets/pokedex_menu_johto.png"
+hash = "98929ed11f9f43bcbac457b7a083a43d71c979b694782316faf53f043855b4a1"
+
+[[files]]
+file = "config/fancymenu/customizablemenus.txt"
+hash = "bad5f80309509193d83c4236c9c24fc95ddabce06d370302c4033a1648d47245"
+
+[[files]]
 file = "config/fancymenu/customization/cobbleverse_main_curseforge.txt"
-hash = "bae2132f7e740444ca68e06250f91eb4c6ca8b69b4fcec15d8a5f16ab2560e6b"
+hash = "2ec991cb979a190f6dc5eb00b9266261609c2debd74e6ee81f3db271441ae87a"
 
 [[files]]
 file = "config/fancymenu/customization/cobbleverse_multiplayer_screen.txt"
@@ -54,15 +82,31 @@ hash = "54169cc884b90e5c35adfea2b790eaac2a8921ffedf7a3f7385af59b9bd43049"
 
 [[files]]
 file = "config/fancymenu/customization/cobbleverse_pause_menu_curseforge.txt"
-hash = "73114e74a7e71a5304038cc305b04d8374c894684a358da945f24f7ddb0e1d78"
+hash = "646dc736a66ffa13feb204d22c5b12e949b72b22619c726e686a919d3e8e3546"
 
 [[files]]
 file = "config/fancymenu/customization/cobbleverse_resourcepack_selection.txt"
 hash = "7c20705e14b882df3f3445bc0d5c63a3598190d75035e146ded88d211dc3ac54"
 
 [[files]]
+file = "config/fancymenu/customization/incapazes_conectar_johto.txt"
+hash = "8d3bed26a0fa6314ffacb4dc9a44259f46b9787bfbc7894a633fd3ecfd513bc1"
+
+[[files]]
 file = "config/fancymenu/customization/incapazes_menu_johto.txt"
-hash = "a8e99c4a6008c34cad76f2d44d4d05267e7c742d5fac2fed17816d4c0650b4c1"
+hash = "9a0932fd9f0d58c8dc55f43c8c25888b9f056510c352b35f6f92753c6977f697"
+
+[[files]]
+file = "config/fancymenu/customization/incapazes_pausa_johto.txt"
+hash = "e5b7dc4323e59c998c788cc2828037ea95608ec9a69910091dc8179cb9dfd364"
+
+[[files]]
+file = "config/fancymenu/customization/incapazes_progreso_johto.txt"
+hash = "5880ee9ea3563bc5922d6f1855c394300f02f6f2c709d97274fd0c0a36a93095"
+
+[[files]]
+file = "config/fancymenu/customization/incapazes_terreno_johto.txt"
+hash = "baaacaf493a0ae08b3cfe243f44697159a100af8c879c4739a1736f6864cd390"
 
 [[files]]
 file = "config/fancymenu/options.txt"
@@ -95,6 +139,10 @@ hash = "33dc6754230b09ea4148488d00cf5320b0ea39382bfa143b94064077bc606807"
 [[files]]
 file = "config/fancymenu/slideshows/johto/properties.txt"
 hash = "e12af11c222eeecf5f1a7d70436005bc9180d68c844016fdd6877c5d8dab54cc"
+
+[[files]]
+file = "config/incapazes/carga_johto/background.png"
+hash = "ba45bbbcdf4581493a3854ff2999f57718911402a6a77ca6f127b4824be4b7ee"
 
 [[files]]
 file = "config/resourcepackoverrides.json"
@@ -440,8 +488,8 @@ hash = "77f6e9023549d98ee3d99c7417fa1863cfd27d734c8c1f60fbf6455d2dbb5d72"
 metafile = true
 
 [[files]]
-file = "mods/incapazes-1.0.0.jar"
-hash = "a0a724a0f56522454591564095774bfb303e1c4bfebf4125882dad5987f4551c"
+file = "mods/incapazes-1.1.0.jar"
+hash = "14c0ba2d2465f0f3af050b4c2bdd3133d21b0e3f01ac35e1519efee425e8fd81"
 
 [[files]]
 file = "mods/infinite-music.pw.toml"
@@ -795,4 +843,4 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/Cobbleverse Espanol Latino.zip"
-hash = "8c72ffed0a934dc68db516144bc4b1b894d49d19eebb2fd35a60e695cf1919ea"
+hash = "3b4b975989d2307cf50d96ab5fa7faf2a35e88ad60e8e91777d83ad1969c8ad9"
