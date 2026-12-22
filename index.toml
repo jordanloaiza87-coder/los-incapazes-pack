@@ -74,7 +74,7 @@ hash = "bad5f80309509193d83c4236c9c24fc95ddabce06d370302c4033a1648d47245"
 
 [[files]]
 file = "config/fancymenu/customization/cobbleverse_main_curseforge.txt"
-hash = "2ec991cb979a190f6dc5eb00b9266261609c2debd74e6ee81f3db271441ae87a"
+hash = "042ce7844ad05b44580701c9f3aa3b1a3e5c7f3742ffca40d5960539d4b4bb17"
 
 [[files]]
 file = "config/fancymenu/customization/cobbleverse_multiplayer_screen.txt"
@@ -94,7 +94,7 @@ hash = "8d3bed26a0fa6314ffacb4dc9a44259f46b9787bfbc7894a633fd3ecfd513bc1"
 
 [[files]]
 file = "config/fancymenu/customization/incapazes_menu_johto.txt"
-hash = "9a0932fd9f0d58c8dc55f43c8c25888b9f056510c352b35f6f92753c6977f697"
+hash = "2611677bdea880713dfddd14ad8b089ea22f2dd18d0fc1fd9999144297227d15"
 
 [[files]]
 file = "config/fancymenu/customization/incapazes_pausa_johto.txt"
@@ -142,7 +142,7 @@ hash = "e12af11c222eeecf5f1a7d70436005bc9180d68c844016fdd6877c5d8dab54cc"
 
 [[files]]
 file = "config/incapazes/carga_johto/background.png"
-hash = "ba45bbbcdf4581493a3854ff2999f57718911402a6a77ca6f127b4824be4b7ee"
+hash = "6a97b0c3161cdb8ddc225d94e81863e0095fc8c3eb48d4e5dea2e7ac7235fb7c"
 
 [[files]]
 file = "config/resourcepackoverrides.json"
