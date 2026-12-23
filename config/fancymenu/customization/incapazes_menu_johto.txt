@@ -422,7 +422,7 @@ element {
 
 element {
   interactable = true
-  source = %#FFD700%**LOS INCAPAZES · JOHTO**%#% %#C9D6EA%Launcher v1.0.24%#% %#D3D3D3%[%#%%#00E64D%1.21.1%#%%#D3D3D3%]%#%
+  source = %#FFD700%**LOS INCAPAZES · JOHTO**%#% %#C9D6EA%Launcher v1.0.25%#% %#D3D3D3%[%#%%#00E64D%1.21.1%#%%#D3D3D3%]%#%
   source_mode = direct
   shadow = true
   enable_scrolling = false
