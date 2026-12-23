@@ -422,7 +422,7 @@ element {
 
 element {
   interactable = true
-  source = %#FFD700%**LOS INCAPAZES · JOHTO**%#% %#C9D6EA%Launcher v1.0.17%#% %#D3D3D3%[%#%%#00E64D%1.21.1%#%%#D3D3D3%]%#%
+  source = %#FFD700%**LOS INCAPAZES · JOHTO**%#% %#C9D6EA%Launcher v1.0.18%#% %#D3D3D3%[%#%%#00E64D%1.21.1%#%%#D3D3D3%]%#%
   source_mode = direct
   shadow = true
   enable_scrolling = false
@@ -2671,7 +2671,7 @@ element {
   auto_sizing_base_gui_height = 0
   sticky_anchor = false
   anchor_point = bottom-right
-  x = -206
+  x = -232
   y = -62
   width = 44
   height = 36
@@ -2744,9 +2744,9 @@ element {
   auto_sizing_base_gui_height = 0
   sticky_anchor = false
   anchor_point = bottom-right
-  x = -156
+  x = -182
   y = -60
-  width = 150
+  width = 178
   height = 26
   stay_on_screen = true
   element_loading_requirement_container_identifier = 10470000-0000-4000-9000-000000000003-1798000000000
@@ -2810,9 +2810,9 @@ element {
   auto_sizing_base_gui_height = 0
   sticky_anchor = false
   anchor_point = bottom-right
-  x = -156
+  x = -182
   y = -38
-  width = 152
+  width = 178
   height = 16
   stay_on_screen = true
   element_loading_requirement_container_identifier = 10470000-0000-4000-9000-000000000004-1798000000000
