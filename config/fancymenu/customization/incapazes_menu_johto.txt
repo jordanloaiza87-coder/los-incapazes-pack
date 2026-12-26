@@ -4,7 +4,7 @@ layout-meta {
   identifier = title_screen
   render_custom_elements_behind_vanilla = true
   last_edited_time = 1793374720890
-  is_enabled = true
+  is_enabled = false
   randommode = false
   randomgroup = 1
   randomonlyfirsttime = false
@@ -422,7 +422,7 @@ element {
 
 element {
   interactable = true
-  source = %#FFD700%**LOS INCAPAZES · JOHTO**%#% %#C9D6EA%Launcher v1.0.36%#% %#D3D3D3%[%#%%#00E64D%1.21.1%#%%#D3D3D3%]%#%
+  source = %#FFD700%**LOS INCAPAZES · JOHTO**%#% %#C9D6EA%Launcher v1.0.37%#% %#D3D3D3%[%#%%#00E64D%1.21.1%#%%#D3D3D3%]%#%
   source_mode = direct
   shadow = true
   enable_scrolling = false

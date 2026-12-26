@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/customsplashscreen/background.png"
-hash = "c830004f5f1eb4024b9095363aa3ea48910cd2641c9da230e8078b4e551dcbeb"
+hash = "597342f2b678738462072e45957c7d379040b02c695b908b1642da84ad33d9e3"
 
 [[files]]
 file = "config/fancymenu/assets/boton_johto.png"
@@ -38,7 +38,7 @@ hash = "122507349fc8de476fa97ba514fffe937a67ff13d84fea060f794ad93d3f123d"
 
 [[files]]
 file = "config/fancymenu/assets/incapaz_zorexeclipse.png"
-hash = "e82e254d316ba20e72dd0be46f640d221eae2d2f3ee39efdb655288b78035977"
+hash = "f25796f5c5d3dc12c25d595fe79576d37e1c4821b5a919f90782485aec0d6334"
 
 [[files]]
 file = "config/fancymenu/assets/incapazes_icon_16.png"
@@ -74,7 +74,7 @@ hash = "bad5f80309509193d83c4236c9c24fc95ddabce06d370302c4033a1648d47245"
 
 [[files]]
 file = "config/fancymenu/customization/cobbleverse_main_curseforge.txt"
-hash = "6c2a870befbfb2cf01028308c97a6261f7d0cce81965a9a2777df80c5fb3f5d0"
+hash = "89b9342beeb49a258273751406720b78152562be261821697ee9edf16ed6aa68"
 
 [[files]]
 file = "config/fancymenu/customization/cobbleverse_multiplayer_screen.txt"
@@ -82,7 +82,7 @@ hash = "54169cc884b90e5c35adfea2b790eaac2a8921ffedf7a3f7385af59b9bd43049"
 
 [[files]]
 file = "config/fancymenu/customization/cobbleverse_pause_menu_curseforge.txt"
-hash = "646dc736a66ffa13feb204d22c5b12e949b72b22619c726e686a919d3e8e3546"
+hash = "c60dc84a21648c013912edbd8b8fc3e8f60976786bc3723fc8cd39942a157221"
 
 [[files]]
 file = "config/fancymenu/customization/cobbleverse_resourcepack_selection.txt"
@@ -90,23 +90,23 @@ hash = "7c20705e14b882df3f3445bc0d5c63a3598190d75035e146ded88d211dc3ac54"
 
 [[files]]
 file = "config/fancymenu/customization/incapazes_conectar_johto.txt"
-hash = "8d3bed26a0fa6314ffacb4dc9a44259f46b9787bfbc7894a633fd3ecfd513bc1"
+hash = "8a0378a495dadcf518de4042d2f4fa33f9fd9dede19f803fb69c62e35bb67710"
 
 [[files]]
 file = "config/fancymenu/customization/incapazes_menu_johto.txt"
-hash = "fc0d1eee89c445236c59e72cc2848136fa8ccdd252ac53c7751bc2e0428c3b73"
+hash = "780f779c33c32de2ee7a68bfa4be668ad3cc8b9902203e048560cbe286c76ac5"
 
 [[files]]
 file = "config/fancymenu/customization/incapazes_pausa_johto.txt"
-hash = "e5b7dc4323e59c998c788cc2828037ea95608ec9a69910091dc8179cb9dfd364"
+hash = "107dccee82b7dbc9ca00a9bec6bfa58943560414ea65a1d47ae4eed17ff25921"
 
 [[files]]
 file = "config/fancymenu/customization/incapazes_progreso_johto.txt"
-hash = "5880ee9ea3563bc5922d6f1855c394300f02f6f2c709d97274fd0c0a36a93095"
+hash = "4cbd7ce3286f18943f4603ab382b395946ce0bbffa54e75b588de661bf7192f6"
 
 [[files]]
 file = "config/fancymenu/customization/incapazes_terreno_johto.txt"
-hash = "baaacaf493a0ae08b3cfe243f44697159a100af8c879c4739a1736f6864cd390"
+hash = "587a123c7299cb8b50e9d3e98798c028718ab3759f731ef854995573d411e8bc"
 
 [[files]]
 file = "config/fancymenu/options.txt"
@@ -146,7 +146,7 @@ hash = "6a97b0c3161cdb8ddc225d94e81863e0095fc8c3eb48d4e5dea2e7ac7235fb7c"
 
 [[files]]
 file = "config/incapazes_version.txt"
-hash = "e3ed65cecab00d9a979fd3d5c1179cbc88e5343d5c56e5bf352f83050a33ff95"
+hash = "1d912c00a83c8a55c9a7f4ec0fb15879f667eeab734b7663e3099c40a8741d8b"
 
 [[files]]
 file = "config/resourcepackoverrides.json"
@@ -492,8 +492,8 @@ hash = "77f6e9023549d98ee3d99c7417fa1863cfd27d734c8c1f60fbf6455d2dbb5d72"
 metafile = true
 
 [[files]]
-file = "mods/incapazes-1.8.9.jar"
-hash = "8b3db97592f6427229c100dd182ce2546fbf57c4f533ab1f68a7662669cd528e"
+file = "mods/incapazes-1.9.0.jar"
+hash = "cf574e25fc71246f04f58737e94d270a3ccbb55c884c1c67f13f88a1b7675490"
 
 [[files]]
 file = "mods/infinite-music.pw.toml"
