@@ -74,7 +74,7 @@ hash = "bad5f80309509193d83c4236c9c24fc95ddabce06d370302c4033a1648d47245"
 
 [[files]]
 file = "config/fancymenu/customization/cobbleverse_main_curseforge.txt"
-hash = "08787db157d86a70786d2426f9feb5eb4e0ddebd9ffe91c2c20d57321503929d"
+hash = "bd56e776a0aabad5b68a09d3a9445a039e0f5f85973b262c8f99b8e0568816dd"
 
 [[files]]
 file = "config/fancymenu/customization/cobbleverse_multiplayer_screen.txt"
@@ -94,7 +94,7 @@ hash = "8a0378a495dadcf518de4042d2f4fa33f9fd9dede19f803fb69c62e35bb67710"
 
 [[files]]
 file = "config/fancymenu/customization/incapazes_menu_johto.txt"
-hash = "f5043af334e12669c1fbcb46ca82169f399b597b377b6fb4003c2f60817e548f"
+hash = "6084d7e54af1e6be6b648c7d56af9c4540a2fdd50daf70d419498265c7cb20a0"
 
 [[files]]
 file = "config/fancymenu/customization/incapazes_pausa_johto.txt"
@@ -146,7 +146,7 @@ hash = "6a97b0c3161cdb8ddc225d94e81863e0095fc8c3eb48d4e5dea2e7ac7235fb7c"
 
 [[files]]
 file = "config/incapazes_version.txt"
-hash = "b03dbf0dd88faee7c78f184823e7c0270208f0465dc8e61fbe354544acb93239"
+hash = "33325b5a0e253452a6b8fc52bbab7c9b7f37dc22e6538798c3aed057ae9ac5e4"
 
 [[files]]
 file = "config/resourcepackoverrides.json"
@@ -497,8 +497,8 @@ hash = "77f6e9023549d98ee3d99c7417fa1863cfd27d734c8c1f60fbf6455d2dbb5d72"
 metafile = true
 
 [[files]]
-file = "mods/incapazes-1.9.14.jar"
-hash = "fbf86fa90ef56ce6c5ea47f721d55dd3613b1dbf14fbe173cf8625a7636fd2bc"
+file = "mods/incapazes-1.9.15.jar"
+hash = "01ee67893ead433990d0503da1cf5afe5653a2780c259a437d7c447a9fb5da15"
 
 [[files]]
 file = "mods/infinite-music.pw.toml"
