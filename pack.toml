@@ -1,12 +1,12 @@
 name = "Los Incapazes - Cobbleverse"
 author = "itsjordanXD"
-version = "1.0.56"
+version = "1.0.57"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "61b5970b3ba75862884f7f4294c47d1b65ccf16119ebe295a6574bd01ddc3926"
+hash = "2421aafa27384b9be73af6a29ec962109c69bb864f215bd816ca68b4a9ffba5c"
 
 [versions]
 fabric = "0.19.5"
